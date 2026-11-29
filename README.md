@@ -33,115 +33,106 @@ Execute the program using runserver command.
 <title>Google <div class="Timetable"></div></title> 
     <body>  
      <center>  
-     <img src="logo.png" height="150" width="800"> 
+     <img src="/logo.png" height="150" width="800"> 
      </center> 
       <h3 align="center">  SLOT TIME TABLE - STUDENT NAME ( ROLL NO. ) </h3> 
         <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan"> 
-        <tr>
-                <th>Day</th>
-                <th>8-9.30</th>
-                <th>9.45-11.15</th>
-                <th>11.15-1.15</th>
-                <th>1.15-2.45</th>
-                <th>3-4.30</th>
-            </tr>
-            <tr>
-                <td>Monday</td>
-                <td></td>
-                <td>Python</td>
-                <td rowspan="5">Lunch and Mentor Meet</td>
-                <td>Web dev</td>
-                <td>EDM</td>
-            </tr>
-            <tr>
-                <td>Tuesday</td>
-                <td rowspan="2">Maths for AI</td>
-                <td>German</td>
-                
-                <td>Digital Electronics</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>Wednesday</td>
-                <td></td>
-                <td></td>
-                <td>EMPD</td>
-            </tr>
-            <tr>
-                <td>Thursday</td>
-                <td>Python</td>
-                <td>Web Dev</td>
-                
-                <td></td>
-                <td>EMPD</td>
-            </tr>
-            <tr>
-                <td>Friday</td>
-                <td>Maths for AI</td>
-                <td></td>
-                
-                <td>Web dev</td>
-                <td>EDM</td>
-            </tr>
-            <tr>
-                <td>Saturday</td>
-                <td>Python</td>
-                <td>Digital Electronics</td>
-                <td>Lunch</td>
-                <td>German</td>
-                <td></td>
-            </tr>
-         </table>
-
-         <br>  
-    <table border="5" cellpadding="7" cellspacing="2" align="center"> 
         <tr> 
+          <th bgcolor="yellow">Day</th>     
+          <th bgcolor="yellow">8-10</th> 
+          <th bgcolor="yellow">10-12</th> 
+          <th bgcolor="yellow">12-1</th> 
+          <th bgcolor="yellow">1-3</th> 
+          <th bgcolor="yellow">3-5</th> 
+        </tr> 
+        <tr> 
+           <th bgcolor="yellow">MONDAY </th> 
+           <td>FREE SLOT  </td> 
+           <td>WEB APP    </td> 
+           <td rowspan="6">L<br>U<br>N<br>C<br>H </td> 
+           <td>PYTHON     </td> 
+           <td>FREE SLOT  </td> 
+        </tr> 
+        <tr> 
+            <th bgcolor="yellow">TUESDAY  </th> 
+            <td>FREE SLOT </td> 
+            <td>STATISTICS</td> 
+            <td>ENGLISH   </td> 
+            <td>FREE SLOT </td> 
+         </tr>  
+         <tr> 
+            <th bgcolor="yellow">WEDNESDAY </th> 
+            <td>FREE SLOT </td> 
+            <td>FREE SLOT </td> 
+            <td>MENTOR    </td> 
+            <td>FREE SLOT </td> 
+         </tr>  
+         <tr> 
+            <th bgcolor="yellow">THURSDAY  </th> 
+            <td>MACHINE   </td> 
+            <td>STATISTICS</td> 
+            <td>ENGLISH   </td> 
+            <td>FREE SLOT </td> 
+         </tr> 
+          <tr> 
+            <th bgcolor="yellow">FRIDAY    </th> 
+            <td>MACHINE   </td> 
+            <td>PYTHON    </td> 
+            <td>C PROGRAM  </td> 
+            <td>FREE SLOT </td> 
+         </tr> 
+         <tr> 
+            <th bgcolor="yellow">SATURDAY  </th> 
+            <td>STATISTICS</td> 
+            <td>C PROGRAM  </td> 
+            <td>FREE SLOT </td> 
+            <td>WEB  APP  </td> 
+         </tr> 
+        </table> 
+        <br>  
+        <table border="5" cellpadding="7" cellspacing="2" align="center"> 
+         <tr> 
            <th><h4>S.NO</h4></th>     
            <th><h4>SUBJECT CODE </h4></th> 
            <th><h4>SUBJECT NAME </h4></th> 
-        </tr> 
-        <tr> 
+         </tr> 
+         <tr> 
             <th>1.</th> 
-            <td>26ODJ076</td> 
-            <td>Mathematics for Artificial Intelligence</td> 
-        </tr> 
-        <tr> 
+            <td>4S3-1</td> 
+            <td>PYTHON PROGRAMMING  </td> 
+         </tr> 
+         <tr> 
              <th>2.</th> 
-             <td>26ODJ052</td> 
-             <td>Engineering Mechanics and Product Development</td> 
-        </tr>  
-        <tr> 
-             <th>3.</th> 
-             <td>26ODJ085</td>
-             <td>Python Programming</td> 
-        </tr>  
-        <tr> 
+             <td>4V1-2</td> 
+             <td>COMMUNICATION ENGLISH  </td> 
+          </tr>  
+          <tr>
+             <th>3.</th>
+             <td>4I3-1</td> 
+             <td>INTRODUCTION TO MACHINE LEARNING  </td> 
+          </tr>  
+          <tr> 
              <th>4.</th> 
-             <td>26ODJ125</td> 
-             <td>Fundamentals of Web Application Development</td> 
-        </tr> 
-        <tr>
+             <td>4L1-1</td> 
+             <td>FUNDAMENDALS OF C PROGRAMMING  </td> 
+          </tr> 
+           <tr> 
              <th>5.</th> 
-             <td>26ODJ015</td> 
-             <td>Engineering Design and Modelling</td> 
-        </tr> 
-        <tr> 
+             <td>4M3-1</td> 
+             <td>STATISTICS AND NUMERICALS METHODS  </td> 
+          </tr> 
+          <tr> 
              <th>6.</th> 
-             <td>26ODJ090</td> 
-             <td>Digital Electronics </td> 
-        </tr>
-        <tr>
-            <th>7.</th>
-            <td>26ODJ050</td>
-            <td>German Language A1 Basic</td>
-        </tr>
-        </table>    
+             <td>6J1-1</td> 
+             <td>FUNDAMENDALS OF WEB APPLICATION DEVELOPMENT   </td> 
+          </tr> 
+         </table>    
     </body> 
-</html>
+</html> 
 ```
 
 ## OUTPUT
-![alt text](image-1.png)
+![alt text](image.png)
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
